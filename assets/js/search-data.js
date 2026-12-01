@@ -39,6 +39,9 @@ ninja.data = [{
           section: "News",},{id: "news-released-a-pre-print-of-a-new-manuscript-that-discusses-explanation-multiplicity-issues-a-call-to-action-to-incorporate-context-of-use-into-explanations-and-introduces-a-unified-shapley-value-definition-a-new-explanation-lifecycle-and-shapley-value-explainability-cards",
           title: 'Released a pre-print of a new manuscript that discusses explanation multiplicity, issues a...',
           description: "",
+          section: "News",},{id: "news-released-a-new-version-of-our-new-manuscript",
+          title: 'Released a  new version of our new manuscript!',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
